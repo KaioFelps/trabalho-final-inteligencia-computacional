@@ -19,3 +19,5 @@ requirements.txt
 .env
 .DS_Store
 relatorio/**/*
+*.pdf
+.vscode/
